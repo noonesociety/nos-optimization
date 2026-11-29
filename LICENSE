@@ -1,0 +1,106 @@
+NØS optimization — Лицензионное соглашение / License Agreement
+Copyright (c) 2026 dashhxa и tetsuya. Все права защищены. / All rights reserved.
+
+================================================================
+РУССКАЯ ВЕРСИЯ (при расхождении имеет преимущество)
+================================================================
+
+Это несвободное (проприетарное) программное обеспечение. Правообладатели —
+авторы, публикующиеся под именами dashhxa и tetsuya (далее «Автор»). Исходный код,
+интерфейс, тексты, оформление и собранное приложение NØS optimization (далее
+«Программа») принадлежат Автору. Всё, что прямо не разрешено ниже, запрещено.
+
+1. РАЗРЕШЕНО (личное использование)
+   Вам бесплатно разрешается устанавливать и использовать официальную сборку
+   Программы на принадлежащих вам или находящихся в вашем личном распоряжении
+   компьютерах, в личных, некоммерческих целях.
+
+2. РАСПРОСТРАНЕНИЕ
+   Разрешается передавать другим людям только оригинальный, неизменённый
+   официальный установщик, бесплатно и без вознаграждения. Запрещается
+   распространять изменённые сборки, распакованные части Программы, а также
+   выдавать Программу или её части за своё произведение.
+
+3. ЗАПРЕЩЕНО КОММЕРЧЕСКОЕ ИСПОЛЬЗОВАНИЕ
+   Без письменного разрешения Автора запрещается любое коммерческое
+   использование Программы и её частей, в том числе: продажа, сдача в аренду,
+   включение в платные продукты или услуги, оказание платных услуг с её
+   помощью, предустановка на продаваемые компьютеры, показ рекламы в ней,
+   использование в деятельности организации для получения дохода.
+
+4. ЗАПРЕТ НА ПЕРЕДЕЛКУ И ПРОИЗВОДНЫЕ
+   Запрещается изменять, переводить, адаптировать Программу и создавать на её
+   основе производные произведения, а также декомпилировать, дизассемблировать
+   и иным образом исследовать исходный код, кроме случаев, прямо разрешённых
+   законом и только в пределах, которые закон запрещает ограничивать.
+
+5. ЗАПРЕТ НА ИСПОЛЬЗОВАНИЕ ИСКУССТВЕННЫМ ИНТЕЛЛЕКТОМ
+   Запрещается использовать Программу, её исходный код, интерфейс и тексты
+   целиком или частично: как данные для обучения, дообучения или настройки
+   любых систем машинного обучения и искусственного интеллекта; как ввод
+   (контекст, пример, образец) для порождения похожего или производного
+   продукта; а также использовать инструменты искусственного интеллекта для
+   воспроизведения, переписывания, перевода или создания производных Программы.
+
+6. СОХРАНЕНИЕ УВЕДОМЛЕНИЙ
+   Запрещается удалять или изменять сведения об авторских правах, имя Автора,
+   данную лицензию и встроенные уведомления.
+
+7. ОТСУТСТВИЕ ГАРАНТИЙ И ОТВЕТСТВЕННОСТИ
+   Программа изменяет настройки операционной системы и предоставляется «КАК
+   ЕСТЬ», без каких-либо гарантий. Автор не несёт ответственности за любой
+   ущерб, возникший из использования Программы. Вы используете её на свой риск.
+
+8. ПРЕКРАЩЕНИЕ
+   При нарушении любого условия права, предоставленные этой лицензией,
+   прекращаются автоматически.
+
+По вопросам коммерческой лицензии и иных разрешений обращайтесь к Автору
+(dashhxa и tetsuya; GitHub: dashhxa).
+
+================================================================
+ENGLISH VERSION (the Russian version prevails in case of conflict)
+================================================================
+
+This is proprietary software. The copyright holders are the authors publishing
+under the names dashhxa and tetsuya ("the Author"). The source code, interface, texts,
+design and the compiled NØS optimization application ("the Software") belong to
+the Author. Everything not expressly permitted below is prohibited.
+
+1. PERMITTED (personal use). You may install and use the official build of the
+   Software, free of charge, on computers you own or personally control, for
+   personal, non-commercial purposes.
+
+2. DISTRIBUTION. You may give others only the original, unmodified official
+   installer, free of charge. Distributing modified builds or extracted parts,
+   or passing the Software off as your own work, is prohibited.
+
+3. NO COMMERCIAL USE. Without the Author's written permission, any commercial
+   use of the Software or its parts is prohibited, including selling, renting,
+   bundling into paid products or services, providing paid services with it,
+   pre-installing it on computers for sale, showing advertising in it, or using
+   it in an organization's activity to generate revenue.
+
+4. NO DERIVATIVES. You may not modify, translate, adapt or create derivative
+   works of the Software, nor decompile, disassemble or otherwise reverse
+   engineer it, except where applicable law expressly permits and only to the
+   extent such a right cannot be excluded.
+
+5. NO AI USE. You may not use the Software, its source code, interface or
+   texts, in whole or in part, as training, fine-tuning or configuration data
+   for any machine-learning or artificial-intelligence system; as input
+   (context, example or sample) to produce a similar or derivative product; nor
+   use AI tools to reproduce, rewrite, translate or create derivatives of it.
+
+6. NOTICES. You may not remove or alter copyright notices, the Author's name,
+   this license or embedded notices.
+
+7. NO WARRANTY OR LIABILITY. The Software changes operating-system settings and
+   is provided "AS IS" without warranty of any kind. The Author is not liable
+   for any damage arising from its use. You use it at your own risk.
+
+8. TERMINATION. The rights granted by this license terminate automatically upon
+   any breach of its terms.
+
+For a commercial license or other permissions, contact the Author
+(dashhxa и tetsuya; GitHub: dashhxa).
