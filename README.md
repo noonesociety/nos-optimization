@@ -170,7 +170,6 @@ NØS меняет только настройки Windows и в игры не в
 Проприетарное ПО, © 2026 dashhxa и tetsuya. Бесплатно для личного некоммерческого использования. Передавать можно только оригинальный неизменённый установщик. Подробности в [LICENSE](LICENSE).
 
 ---
-
 ## English
 
 **NØS optimization** is a Windows 10/11 optimizer for gamers: GTA 5 RP, FACEIT, CS2, Valorant and other online games. Every change can be undone.
